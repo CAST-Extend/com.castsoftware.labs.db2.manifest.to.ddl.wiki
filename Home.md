@@ -17,7 +17,7 @@ Download from CAST Extend.
 5. CD new folder.
 6. Run the conversion tool with the following commands.
 
-****.\Create_DDL_from_Manifest.ps1** folder <input> <OUT>**
+****.\Create_DDL_from_Manifest.ps1** folder input OUT**
 
 # What results can you expect?
 In the OUT folder, a new **Processed.sql** will be created.
