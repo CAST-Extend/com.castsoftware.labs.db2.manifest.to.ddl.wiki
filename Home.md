@@ -1,4 +1,4 @@
-Welcome to the com.castsoftware.labs.db2.manifest.to.ddl wiki!
+[DEPRECATED] [DONOT USE]  Welcome to the com.castsoftware.labs.db2.manifest.to.ddl wiki!
 
 # Introduction
 Use this extension to convert DB2 Manifest files to single DDL file.
